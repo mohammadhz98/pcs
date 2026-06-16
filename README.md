@@ -31,25 +31,21 @@ The product focuses on simplifying engineering analysis, reducing manual Excel-b
 
 ![Dashboard](screenshots/screenshot-01.png)
 
-### Data Visualization
+### Data Modification
 
-![Visualization](screenshots/screenshot-02.png)
+![Modification](screenshots/screenshot-02.png)
 
-### Map View
+### Synchronization of Charts, Tables, and Maps
 
-![Map](screenshots/screenshot-03.png)
+![Synchronization](screenshots/screenshot-03.png)
 
-### Project Management
+### Chart Drawing
 
-![Projects](screenshots/screenshot-04.png)
+![Chart-Drawing](screenshots/screenshot-04.png)
 
-### Inspection Data
+### Settings
 
-![Inspection](screenshots/screenshot-05.png)
-
-### Reporting & Export
-
-![Reporting](screenshots/screenshot-06.png)
+![Settings](screenshots/screenshot-05.png)
 
 ## Architecture
 
